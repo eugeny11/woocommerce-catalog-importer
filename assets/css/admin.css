@@ -1,0 +1,150 @@
+
+/* Catalog Importer — WordPress admin interface */
+
+.nwp-ci {
+    --nwp-ci-primary: #2271b1;
+    --nwp-ci-border: #dcdcde;
+    --nwp-ci-surface: #fff;
+    --nwp-ci-muted: #646970;
+    --nwp-ci-danger: #b32d2e;
+    --nwp-ci-warning: #dba617;
+
+    max-width: 1120px;
+}
+
+.nwp-ci h1 {
+    margin-bottom: 16px;
+    font-size: 26px;
+    font-weight: 600;
+}
+
+.nwp-ci h2 {
+    margin: 28px 0 16px;
+    font-size: 20px;
+}
+
+.nwp-ci-form {
+    margin-top: 24px;
+    padding: 24px;
+    border: 1px solid var(--nwp-ci-border);
+    border-radius: 8px;
+    background: var(--nwp-ci-surface);
+    box-shadow: 0 2px 6px rgb(0 0 0 / 4%);
+}
+
+.nwp-ci-form .form-table {
+    margin-top: 0;
+}
+
+.nwp-ci-form .form-table th {
+    width: 160px;
+}
+
+.nwp-ci-form input[type="file"],
+.nwp-ci-form select {
+    max-width: 100%;
+}
+
+.nwp-ci-form select {
+    min-width: 220px;
+}
+
+.nwp-ci-form .description {
+    margin-top: 8px;
+    color: var(--nwp-ci-muted);
+}
+
+.nwp-ci-form .submit {
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.nwp-ci-form[aria-busy="true"] {
+    cursor: progress;
+}
+
+.nwp-ci-form .nwp-ci-warning {
+    padding: 12px 16px;
+    border-left: 4px solid var(--nwp-ci-warning);
+    border-radius: 2px;
+    background: #fcf9e8;
+    color: #614200;
+}
+
+.nwp-ci-form .nwp-ci-file-error {
+    color: var(--nwp-ci-danger);
+}
+
+.nwp-ci-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin: 20px 0 24px;
+}
+
+.nwp-ci-summary li {
+    margin: 0;
+    padding: 20px 16px;
+    border: 1px solid var(--nwp-ci-border);
+    border-top: 3px solid var(--nwp-ci-primary);
+    border-radius: 6px;
+    background: var(--nwp-ci-surface);
+    font-size: 14px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.nwp-ci-table-wrap {
+    width: 100%;
+    margin-top: 20px;
+    overflow-x: auto;
+    border: 1px solid var(--nwp-ci-border);
+    border-radius: 6px;
+}
+
+.nwp-ci-table-wrap .widefat {
+    min-width: 640px;
+    border: 0;
+    box-shadow: none;
+}
+
+.nwp-ci-table-wrap th {
+    padding: 14px 12px;
+    font-weight: 600;
+}
+
+.nwp-ci-table-wrap td {
+    padding: 12px;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+.nwp-ci-table-wrap th:last-child {
+    width: 40%;
+}
+
+@media (max-width: 782px) {
+    .nwp-ci-form {
+        padding: 16px;
+    }
+
+    .nwp-ci-form .form-table th {
+        width: auto;
+    }
+
+    .nwp-ci-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .nwp-ci-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .nwp-ci-form select {
+        width: 100%;
+        min-width: 0;
+    }
+}

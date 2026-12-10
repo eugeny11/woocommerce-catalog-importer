@@ -1,0 +1,41 @@
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+wp-config.php
+auth.json
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# IDE settings
+/.idea/
+/.vscode/
+*.code-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Test artifacts
+.phpunit.result.cache
+/.phpunit.cache/
+/coverage/
+
+# Local data and temporary files
+/tmp/
+/private/
+/local-data/
+*.sql
+*.sql.gz
+
+# Archives
+*.zip
+*.rar
+*.tar.gz
