@@ -30,7 +30,14 @@ final class Csv_Parser {
                 rewind( $handle );
             }
 
-            $start     = ftell( $handle );
+            $start = ftell( $handle );
+
+            if ( false === $start ) {
+                throw new RuntimeException(
+                    'Unable to determine the CSV file position.'
+                );
+            }
+
             $delimiter = $this->detect_delimiter( $handle, $start );
 
             $headers = fgetcsv(
