@@ -142,7 +142,11 @@ final class Csv_Parser {
 
         foreach ( [ ',', ';', "\t" ] as $delimiter ) {
 
-            fseek( $handle, $start );
+            if ( 0 !== fseek( $handle, $start ) ) {
+                throw new RuntimeException(
+                    'Unable to seek to the CSV header.'
+                );
+            }
 
             $fields = fgetcsv(
                 $handle,
@@ -167,7 +171,11 @@ final class Csv_Parser {
             }
         }
 
-        fseek( $handle, $start );
+        if ( 0 !== fseek( $handle, $start ) ) {
+            throw new RuntimeException(
+                'Unable to seek to the CSV header.'
+            );
+        }
 
         if ( 1 !== count( $matches ) ) {
             throw new RuntimeException(
