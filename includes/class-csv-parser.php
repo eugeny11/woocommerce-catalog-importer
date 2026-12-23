@@ -111,9 +111,9 @@ final class Csv_Parser {
                 }
 
                 yield $record_number => array_combine(
-                    $headers,
-                    array_map( 'trim', $row )
-                );
+                $headers,
+                $row
+            );
             }
 
             if ( ! feof( $handle ) ) {
